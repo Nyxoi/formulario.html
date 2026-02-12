@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Encuesta</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+        }
+
+        .radio-group {
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Encuesta de Usuario</h2>
+
+    <form action="#" method="POST">
+
+        <!-- 1 -->
+        <label>1. ¿Cuál es tu nombre completo?</label>
+        <input type="text" name="nombre" required>
+
+        <!-- 2 -->
+        <label>2. ¿Cuál es tu correo electrónico?</label>
+        <input type="email" name="correo" required>
+
+        <!-- 3 -->
+        <label>3. ¿Cuál es tu edad?</label>
+        <input type="number" name="edad" required>
+
+        <!-- 4 -->
+        <label>4. ¿Cuál es tu género?</label>
+        <select name="genero" required>
+            <option value="">Selecciona una opción</option>
+            <option>Masculino</option>
+            <option>Femenino</option>
+            <option>Prefiero no decirlo</option>
+        </select>
+
+        <!-- 5 -->
+        <label>5. ¿En qué ciudad vives?</label>
+        <input type="text" name="ciudad" required>
+
+        <!-- 6 -->
+        <label>6. ¿Cuál es tu nivel de estudios?</label>
+        <select name="estudios" required>
+            <option value="">Selecciona una opción</option>
+            <option>Secundaria</option>
+            <option>Preparatoria</option>
+            <option>Universidad</option>
+            <option>Posgrado</option>
+        </select>
+
+        <!-- 7 -->
+        <label>7. ¿Trabajas actualmente?</label>
+        <div class="radio-group">
+            <input type="radio" name="trabajo" value="Si" required> Sí
+            <input type="radio" name="trabajo" value="No"> No
+        </div>
+
+        <!-- 8 -->
+        <label>8. ¿Cuál es tu número de teléfono?</label>
+        <input type="tel" name="telefono" pattern="[0-9]{10}" placeholder="Ejemplo: 5512345678" required>
+
+        <!-- 9 -->
+        <label>9. ¿Cuántas horas al día usas internet?</label>
+        <select name="horas_internet" required>
+            <option value="">Selecciona una opción</option>
+            <option>Menos de 2 horas</option>
+            <option>2 a 4 horas</option>
+            <option>5 a 8 horas</option>
+            <option>Más de 8 horas</option>
+        </select>
+
+        <!-- 10 -->
+        <label>10. ¿Qué navegador usas con más frecuencia?
+        <select name="red_social" required>
+            <option value="">Selecciona una opción</option>
+            <option>OperaG</option>
+            <option>Firefox</option>
+            <option>Chrome</option>
+            <option>Edge</option>
+            <option>Otra</option>
+        </select>
+
+        <button type="submit">Enviar Encuesta</button>
+
+    </form>
+</div>
+
+</body>
+</html>
